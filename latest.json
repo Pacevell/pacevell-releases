@@ -1,0 +1,9 @@
+{
+  "version": "1.1.0",
+  "url": "Pacevell-Setup-1.1.0.exe",
+  "sha256": "9ecc55f479026c1df96ad9b3952c4a3625e813d4777960d3916a8451dfc543f2",
+  "size": 25943686,
+  "notes": "Version 1.1.0\n- Automatische Updates im Launcher\n- Lizenz-Aktivierung\n- Geschützter Release-Build",
+  "date": "2026-12-06",
+  "sig": "gfN-VbyGaDID80wOseqI_pz0TcLi9_eKuOZAEHP_xlO_wIZ88LJ3mBW0EBC9BYtIIKYiwjnOQkN-Yi-xWsovAA"
+}
